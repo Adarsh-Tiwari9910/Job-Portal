@@ -70,7 +70,7 @@ const Login = () => {
               name="email"
               value={input.email}
               onChange={ChangeEventHandler}
-              placeholder="udgeetbhatt271@gmail.com"
+              placeholder="adarshtiwari9910@gmail.com"
             />
           </div>
           <div className="my-2">

@@ -85,11 +85,11 @@ const Signup = () => {
           <h1 className="font-bold text-xl mb-5">Sign Up</h1>
           <div className="my-2">
             <Label>Full Name</Label>
-            <Input type="text" name="fullname" value={input.fullname} onChange={onChangeEventHandler} placeholder="udgeet..." />
+            <Input type="text" name="fullname" value={input.fullname} onChange={onChangeEventHandler} placeholder="adarsh..." />
           </div>
           <div className="my-2">
             <Label>Email</Label>
-            <Input type="email" name="email" value={input.email}  onChange={onChangeEventHandler} placeholder="udgeetbhatt271@gmail.com" />
+            <Input type="email" name="email" value={input.email}  onChange={onChangeEventHandler} placeholder="tiwariadarsh9910@gmail.com" />
           </div>
           <div className="my-2">
             <Label>Phone Number</Label>
